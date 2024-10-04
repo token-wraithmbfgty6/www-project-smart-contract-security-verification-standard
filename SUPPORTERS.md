@@ -11,4 +11,4 @@ This initiative would not have been possible without the support of our sponsors
     <img src="assets/images/solidityscan-logo.png" alt="SolidityScan Logo" style="width: 250px;">
 </div>
 
-The Smart Contract Security Verification Standard (SCSVS) project was established to share insights and best practices derived from extensive research into smart contract security. We extend our gratitude to the CredShields team for their invaluable contributions in defining the initial requirements and launching this important initiative.
+The OWASP SCSVS project was initiated to share the knowledge gained from the CredShields Security Team's research into Smart Contract security while developing [**SolidityScan.com**](https://solidityscan.com), an AI-powered vulnerability scanner for Smart Contracts. We extend our gratitude to [**CredShields**](https://credshields.com) for their efforts in defining the initial requirements and founding this project.
